@@ -1,0 +1,67 @@
+/* css code for the character change javascript practice */
+
+
+/* General body styles */
+
+body {
+      background: url(assets/background.png);
+      font-family: monospace;
+}
+
+.mainContent {
+    text-align: center;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    width: 60%;
+    background-color: rgba(219, 234, 244, 0.7);
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-style: outset;
+}
+
+h3{
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    font-size: 15px;
+    padding: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-right: 100px;
+    margin-left: 100px;
+    background-color: rgba(226, 24, 24, 0.855);
+    border-radius: 25px;
+    color:white;
+}
+
+img {
+    margin: 30px;
+    margin-top: 20px;
+}
+
+
+
+/* buttons */
+
+.button-class {
+  background-color: rgba(226, 24, 24);
+	border: 2px outset;
+	color: white;
+	padding: 10px 20px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+	font-size: 16px;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 4px;
+    font-family: monospace;
+
+}
+
+.button-class:hover{
+    border:2px inset #1054e9;}
